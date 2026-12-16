@@ -2,7 +2,7 @@ version: 2
 
 sources:
   - name: app
-    description: Database operasional aplikasi Kedai Seduh, dimuat bertahap oleh ingest/ekstrak_app.py (semua kolom teks).
+    description: Database operasional aplikasi Kedai Seduh, dimuat oleh ingest/ekstrak_app.py (versi awal muat penuh, semua kolom teks).
     schema: raw_app
     loaded_at_field: _dimuat_pada
     freshness:

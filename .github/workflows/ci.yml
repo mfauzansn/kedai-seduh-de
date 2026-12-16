@@ -1,4 +1,4 @@
-# CI (sesi 10): tiap pull request menjalankan tes ingest dan dbt build di data rekaan yang sama.
+# CI (jalan sejak commit pertama; dibahas di video bonus Git dan CI/CD): tiap push dan pull request menjalankan tes ingest dan dbt build di data rekaan yang sama.
 # Gagal = jangan di-merge. Cuaca mencoba API NASA dulu; kalau API gagal, berkas cadangan dipakai, jadi CI tidak merah
 # hanya karena API luar sedang turun.
 name: ci

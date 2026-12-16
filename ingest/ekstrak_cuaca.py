@@ -1,6 +1,6 @@
 """Cuaca harian per kota toko ke raw_cuaca.harian. VERSI AWAL: hanya membaca berkas cadangan (tanpa internet).
 
-Di sesi 4 kamu menambah pemanggilan API NASA POWER (https://power.larc.nasa.gov, data publik; cantumkan sumbernya),
+Di sesi 3 kamu menambah pemanggilan API NASA POWER (https://power.larc.nasa.gov, data publik; cantumkan sumbernya),
 dengan timeout dan percobaan ulang. Berkas cadangan tetap dipakai kalau API tidak bisa dihubungi.
 """
 import argparse

@@ -1,7 +1,7 @@
 """Muat database aplikasi (SQLite app.db) ke lapisan raw di gudang data (DuckDB). VERSI AWAL: muat penuh.
 
 Versi ini sengaja naif: tiap kali jalan, semua baris semua tabel dibaca ulang dan tabel raw diganti utuh. Benar,
-tapi makin lama makin berat, dan perubahan di antara dua muatan tidak tercatat. Di sesi 5 kamu mengubahnya jadi
+tapi makin lama makin berat, dan perubahan di antara dua muatan tidak tercatat. Di sesi 3 kamu mengubahnya jadi
 ekstrak bertahap dengan watermark dan upsert.
 
 Pakai: python ingest/ekstrak_app.py --sumber data/kedai-seduh/app.db --gudang warehouse.duckdb

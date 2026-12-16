@@ -25,11 +25,11 @@ dan `make semua`.
 | Folder | Isi | Diubah di sesi |
 |---|---|---|
 | `data/` | pembangkit data rekaan dan hasilnya (`kedai-seduh/`, tidak ikut di-commit) | - |
-| `ingest/` | skrip yang memindahkan data sumber ke lapisan raw | 4, 5 |
-| `kedai_dbt/` | proyek dbt: staging, mart, tes, snapshot | 6, 7, 8, 14 |
-| `orkestrasi/` | jadwal pipeline (Airflow) | 9 |
-| `.github/workflows/` | CI tiap pull request, pipeline terjadwal | 9, 10 |
-| `tests/` | tes Python untuk skrip ingest | 5, 10 |
+| `ingest/` | skrip yang memindahkan data sumber ke lapisan raw | 3 |
+| `kedai_dbt/` | proyek dbt: staging, mart, tes, snapshot | 4, 5, 9, video bonus |
+| `orkestrasi/` | jadwal pipeline (Airflow) | 7 |
+| `.github/workflows/` | CI tiap pull request, pipeline terjadwal | 7, video bonus |
+| `tests/` | tes Python untuk skrip ingest | 3, video bonus |
 
 Perintah lain: `make data` (bangkitkan ulang data), `make ingest`, `make dbt`, `make uji`, `make bersih`.
 

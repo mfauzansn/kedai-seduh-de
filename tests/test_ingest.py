@@ -1,4 +1,4 @@
-"""Tes skrip ingest. Versi awal hanya mengecek muat penuh; di sesi 5 kamu menambah tes muat bertahap."""
+"""Tes skrip ingest. Versi awal hanya mengecek muat penuh; di sesi 3 kamu menambah tes muat bertahap."""
 import subprocess
 import sys
 from pathlib import Path

@@ -121,7 +121,7 @@ def bangun(keluar: Path, sampai: date) -> dict:
     harga = {p[0]: p[3] for p in PRODUK}
     perubahan_harga = {1: (date(2026, 3, 1), 27000), 2: (date(2026, 3, 1), 25000), 5: (date(2026, 4, 15), 32000),
                        8: (date(2026, 5, 1), 38000), 13: (date(2026, 2, 1), 24000),
-                       18: (date(2026, 6, 22), 30000)}  # sesudah 15 Juni: bahan demo SCD2 produk (sesi 8)
+                       18: (date(2026, 6, 22), 30000)}  # sesudah 15 Juni: bahan demo SCD2 produk (video bonus dbt lanjutan)
     dihapus = {15: date(2026, 4, 30), 20: date(2026, 5, 31)}
     for pid, nama, kat, h in PRODUK:
         upd, hapus, h_now = awal, None, h

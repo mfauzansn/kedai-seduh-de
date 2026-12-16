@@ -1,6 +1,6 @@
 """Muat log event aplikasi (JSON Lines) ke raw_events.app_events. VERSI AWAL: semua berkas, ganti utuh.
 
-Di sesi 4 kamu memperbaikinya: muat per partisi tanggal, siap untuk field baru, dan bisa diulang tanpa menumpuk.
+Di sesi 3 kamu memperbaikinya: muat per partisi tanggal, siap untuk field baru, dan bisa diulang tanpa menumpuk.
 """
 import argparse
 
