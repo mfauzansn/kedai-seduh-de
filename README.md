@@ -30,6 +30,8 @@ dan `make semua`.
 | `orkestrasi/` | jadwal pipeline (Airflow) | 7 |
 | `.github/workflows/` | CI tiap pull request, pipeline terjadwal | 7, video bonus |
 | `tests/` | tes Python untuk skrip ingest | 3, video bonus |
+| `eksperimen/` | percobaan di luar pipeline: demo CDC dari PostgreSQL | 8 |
+| `docs/` | template design doc satu sampai dua halaman | 9, 10 |
 
 Perintah lain: `make data` (bangkitkan ulang data), `make ingest`, `make dbt`, `make uji`, `make bersih`.
 
