@@ -13,7 +13,7 @@ dibangkitkan program di `data/generator/`, jadi angkanya sama di laptop siapa pu
    make semua
    ```
 
-   Selesai kalau baris terakhir berbunyi `Done. PASS=5 WARN=0 ERROR=0 SKIP=0 NO-OP=0 TOTAL=5`.
+   Selesai kalau baris terakhir berbunyi `Done. PASS=5 WARN=0 ERROR=0 SKIP=0 NO-OP=0 REUSED=0 TOTAL=5`.
 3. Matikan codespace kalau sudah selesai (**Codespaces → Stop**). Kuota gratis GitHub sekitar 60 jam per bulan
    untuk mesin 2 core; codespace yang dibiarkan menyala ikut menghabiskannya.
 
